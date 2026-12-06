@@ -7,7 +7,9 @@ authors = [
     { name = "sokacoding", email = "sokacoding@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "ruff>=0.17.6",
+]
 
 [project.scripts]
 introduction = "introduction:main"
